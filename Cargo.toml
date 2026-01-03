@@ -1,0 +1,8 @@
+[package]
+name = "maybe-trait"
+version = "1.0.0"
+edition = "2024"
+description = "Allows writing functions which are polymorphic over taking an option."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
